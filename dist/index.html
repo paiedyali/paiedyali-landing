@@ -350,6 +350,48 @@
     .steps-brief span{color:#d3deee;font-size:.94rem}
     .top-reassurance{margin-top:12px;font-size:.93rem;color:#ecfdf5}
     @media(max-width:660px){.comparison{grid-template-columns:1fr}.steps-brief{grid-template-columns:1fr}.demo-card{padding:18px}.comparison-panel{padding:15px}}
+
+    /* PaieDyali shared brand — employee public site */
+    :root{--bg-dark:#15354a;--bg-light:#fff;--card:#fff;--accent:#117a75;--btn:#117a75;--btn-hover:#0c625e;--text:#15354a;--text-dark:#15354a;--muted:#536a79;--border:#dce6e9;--shadow:0 3px 12px rgba(21,53,74,.06);--radius:16px;--max:1180px}
+    body{background:#f6f9fa;color:#15354a}
+    .pd-nav{max-width:var(--max);margin:0 auto;padding:24px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .pd-wordmark{font-size:1.7rem;letter-spacing:-.045em;font-weight:800;text-decoration:none;color:#15354a}
+    .pd-wordmark span{color:#117a75}
+    .pd-nav small{display:block;color:#536a79;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+    .pd-nav a:not(.pd-wordmark){color:#117a75;font-weight:600}
+    header{background:#15354a;color:#fff;margin:0 auto 24px;padding:48px 40px;border:0;border-radius:20px;text-align:left;display:grid;grid-template-columns:1.15fr 1fr;gap:32px;align-items:center}
+    header h1{line-height:1.16;letter-spacing:-.035em;font-size:clamp(2rem,3.6vw,3rem)}
+    header p{color:#d3e6e8;opacity:1}
+    header .top-reassurance{color:#d3e6e8;font-size:.9rem}
+    .cta-btn{border-radius:10px;box-shadow:none;font-weight:650}
+    .pd-example{background:white;color:#15354a;border-radius:16px;padding:24px}
+    .pd-example small{color:#536a79}
+    .pd-example strong{display:block;font-size:2.2rem;letter-spacing:-.04em;margin:4px 0 14px;color:#15354a}
+    .pd-example .pd-line{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #dce6e9;padding:9px 0;font-size:.95rem}
+    .pd-example .pd-line:last-child{border-bottom:0}
+    .privacy-banner{background:#edf6f5;border:1px solid #dce6e9;color:#15354a}
+    .privacy-banner strong{color:#15354a}
+    .section,.demo-card{background:white;border:1px solid #dce6e9;box-shadow:var(--shadow);color:#15354a}
+    h2,.section h2,.demo-card h2{color:#15354a;letter-spacing:-.02em}
+    .section p,.section li,.section div,.section span,.section small{color:#15354a}
+    .section p[style]{color:#536a79!important}
+    .section .cta-btn{color:white}
+    .grid div,.steps-brief div{background:#f6f9fa;border:1px solid #dce6e9;box-shadow:none;color:#15354a}
+    .grid div b,.steps-brief strong,.steps-brief span{color:#15354a}
+    .grid a,.demo-card a{color:#117a75!important}
+    .divider{background:#dce6e9}
+    .comparison-panel.before{background:#edf6f5}
+    .fake-slip .fake-line.final{background:#edf6f5}
+    footer{color:#536a79;border-color:#dce6e9}
+    .link-btn{color:#15354a;border-color:#b9cbd0;background:white}
+    .link-btn:hover{background:#edf6f5;border-color:#117a75}
+    .modal{background:white;border-color:#dce6e9;color:#15354a}
+    .modal-header{border-color:#dce6e9}
+    .modal-title,.modal-content,.modal-content h3,.modal-content p,.modal-content li,.close-btn{color:#15354a}
+    .close-btn{background:#edf6f5;border-color:#dce6e9}
+    .pill{background:#edf6f5;border-color:#b9d9d5;color:#117a75}
+    a:focus-visible,button:focus-visible{outline:3px solid #117a75;outline-offset:3px}
+    @media(max-width:760px){header{grid-template-columns:1fr;margin:0 16px 20px;padding:28px 22px;gap:22px}.privacy-banner{margin:0 16px 18px}.pd-nav{padding:20px}.pd-example{padding:18px}}
   </style>
 
   <!-- Google tag (gtag.js) loaded async, but config deferred to idle/load to avoid blocking -->
@@ -382,7 +424,8 @@
 </head>
 
 <body>
-  <header class="fade-in" role="banner">
+  <nav class="pd-nav" aria-label="Navigation principale"><a class="pd-wordmark" href="/">Paie<span>Dyali</span><small>Espace salariés</small></a><a href="mailto:contact@paiedyali.fr">Nous contacter</a></nav>
+  <header class="fade-in" role="banner"><div>
     <h1>Vous recevez votre fiche de paie chaque mois.<br>Comprenez enfin ce qu'elle contient.</h1>
     <p>Brut, cotisations, net imposable, net payé : découvrez le sens des montants de votre bulletin avec un premier aperçu gratuit.</p>
 
@@ -416,7 +459,7 @@
     </script>
 
     <p class="top-reassurance">✓ Premier aperçu gratuit &nbsp; · &nbsp; ✓ Rapport complet facultatif : 7,50 € &nbsp; · &nbsp; ✓ Sans abonnement</p>
-  </header>
+  </div><div class="pd-example" aria-label="Exemple fictif de lecture de bulletin"><small>VOTRE PAIE, EN CLAIR · EXEMPLE FICTIF</small><div style="margin-top:12px">Net payé</div><strong>1 907,23 €</strong><div class="pd-line"><span>Salaire brut</span><b>2 500,00 €</b></div><div class="pd-line"><span>Cotisations salariales</span><b>− 521,01 €</b></div><div class="pd-line"><span>Net avant impôt</span><b>1 978,99 €</b></div><div class="pd-line"><span>Impôt prélevé</span><b>− 71,76 €</b></div></div></header>
 
   <div class="privacy-banner" role="note" aria-live="polite">
     <strong>Confidentialité :</strong> le contrôle initial de lisibilité est gratuit. Pour protéger vos données, le bulletin doit être téléversé à nouveau après paiement pour générer le rapport complet.
